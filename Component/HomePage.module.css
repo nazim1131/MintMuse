@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Caveat:wght@400..700&family=Francois+One&family=Londrina+Outline&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+.HomePage_main {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #0e0e19, #06080e);
+}
+.background_text {
+  display: flex;
+  gap: 15vh;
+  font-size: 40vw;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  background: linear-gradient(to bottom,#3D6795,#1D2B41,#0b0e17,#040411);
+  background-clip: padding-box;
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+
+/* Image Section */
+.image_container {
+  position: relative;
+  z-index: 2;
+}
+
+.landing_page_img {
+  width: 40%;
+  height: 82vh;
+  border-radius: 10px;
+  position: relative;
+  left: 30vw;
+  top: 8vh;
+}
+
+/* Button */
+.Explore_nft_btn {
+  width: 15vw;
+  position: relative;
+  left: 5vh;
+  top: -5vh;
+  z-index: 2;
+  background-color: transparent;
+  color: white;
+  border: 2px solid #ea8127;
+  padding: 20px 60px;
+  font-size: 3vh;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  border-radius: 20vh;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.Explore_nft_btn:hover {
+  background-color: #ea8127;
+  color: black;
+}
+.spann{
+    position: relative;
+    top: -0.5vh;
+    left: 1vh;
+}

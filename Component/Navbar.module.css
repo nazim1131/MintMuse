@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Caveat:wght@400..700&family=Francois+One&family=Londrina+Outline&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+.navBar_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 10vh;
+  padding-left: 5vh;
+}
+.logo {
+  width: 7vw;
+  height: 5vh;
+}
+.navBar_container_right {
+  width: 40vw;
+  display: flex;
+  gap: 7vh;
+  justify-content: center;
+  align-items: center;
+}
+.CreateNft_btn {
+  color: #ea8127;
+  font-size: 2vh;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  text-decoration: none;
+}
+.CreateNft_btn:hover{
+  cursor: pointer;
+}
+
+.home_btn {
+  color: #ea8127;
+  font-size: 2vh;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.home_btn:hover{
+  cursor: pointer;
+}
+
+.about_btn {
+  color: #ea8127;
+  font-size: 2vh;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  text-decoration: none;
+}
+.about_btn:hover{
+  cursor: pointer;
+}
+.Contact_btn {
+  color: #ea8127;
+  border: none;
+  background: none;
+  font-size: 2vh;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  text-decoration: none;
+}
+.Contact_btn:hover {
+  cursor: pointer;
+}
+.ConnectWallet_btn {
+  width: 7vw;
+  height: 4vh;
+  border: none;
+  background-color: #ea8127;
+  color: black;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 2vh;
+  border-top-left-radius: 2vh;
+  border-bottom-right-radius: 2vh;
+  text-decoration: none;
+  padding: 8px 0 0 20px;
+}
+.ConnectWallet_btn:hover {
+  cursor: pointer;
+}

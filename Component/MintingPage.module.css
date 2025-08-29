@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Caveat:wght@400..700&family=Francois+One&family=Londrina+Outline&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+.minting_main {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #0e0e19, #06080e);
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+}
+.mint_head {
+  color: #ea8127;
+  padding-left: 5vh;
+  padding-top: 3vh;
+  font-size: 4vw;
+}
+.form_img{
+  display: flex;
+  justify-content: space-between;
+}
+.minting_form_div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 5vh;
+}
+.details_field {
+  display: flex;
+  flex-direction: column;
+  gap: 3vh;
+}
+.input_type_text {
+  border: 2px solid #ea8127;
+  border-radius: 3vh;
+  background: none;
+  outline: #ea8127;
+  padding: 2vh;
+  width: 30vw;
+  height: 3vh;
+  color: #ea8127;
+  font-size: 2.5vh;
+}
+.details_field textarea {
+  border: 2px solid #ea8127;
+  border-radius: 3vh;
+  background: none;
+  outline: #ea8127;
+  padding: 2vh;
+  width: 30vw;
+  resize: none;
+  font-size: 2.5vh;
+  color: #ea8127;
+}
+.submit_btn {
+  color: #ea8127;
+  font-size: 2vh;
+  width: 13vw;
+  padding: 2.4vh;
+  border: 2px solid #ea8127;
+  border-radius: 2vh;
+  background: none;
+  margin-left: 8vh;
+}
+.submit_btn:hover {
+  cursor: pointer;
+  background-color: #ea8127;
+  color: black;
+}
+.upload{
+  color: #ea8127;
+  font-size: 2vh;
+  width: 13vw;
+  padding: 2.2vh;
+  border: 2px solid #ea8127;
+  border-radius: 2vh;
+}
+.upload:hover{
+  cursor: pointer;
+}
+.mint_img{
+  width: 40vw;
+  height: 75vh;
+  position: relative;
+  top: 1.2vh;
+}

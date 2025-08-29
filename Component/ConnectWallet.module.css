@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Caveat:wght@400..700&family=Francois+One&family=Londrina+Outline&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+.connect_wallet_main {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #0e0e19, #06080e);
+  color: #ea8127;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.connect_head {
+  font-size: 4vw;
+  width: 40vw;
+  margin: 3vh 0 0 5vh;
+}
+.connect_page_content {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 5vh;
+}
+.wallet_connect_btn {
+  display: flex;
+  flex-direction: column;
+  gap: 5vh;
+  margin-top: 10vh;
+  margin-left: 5vh;
+}
+.wallet_btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3vh;
+  width: 20vw;
+  color: #ea8127;
+  border: 3px solid #ea8127;
+  border-radius: 3vh;
+  padding: 3vh;
+  font-size: 3vh;
+}
+.wallet_btn:hover{
+    cursor: pointer;
+}
+.connect_img {
+  width: 40vw;
+  height: 75.5vh;
+  margin-top: -10vh;
+  -webkit-transform: scaleX(-1);
+  transform: scaleX(-1);
+}

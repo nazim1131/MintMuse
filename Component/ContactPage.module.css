@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Caveat:wght@400..700&family=Francois+One&family=Londrina+Outline&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+.contact_page_container {
+  width: 100vw;
+  height: 98vh;
+  background: linear-gradient(to bottom, #0e0e19, #06080e);
+}
+.contact_head {
+  color: #ea8127;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  padding-left: 5vh;
+  padding-top: 3vh;
+  font-size: 4vw;
+}
+.heading_backToTopBtn {
+  display: flex;
+  justify-content: space-between;
+  padding-right: 10vh;
+}
+.back_to_top_btn {
+  color: #ea8127;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 2.5vh;
+  margin-top: 5vh;
+  text-decoration: none;
+}
+.contact_page_content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 5vh;
+  padding-right: 5vh;
+  z-index: 2;
+}
+.formm {
+  display: flex;
+  flex-direction: column;
+  gap: 4vh;
+  width: 40vw;
+  height: 60vh;
+  
+}
+.name_input {
+  width: 30vw;
+  height: 7vh;
+  border: 2px solid #ea8127;
+  outline: #ea8127;
+  background: none;
+  border-radius: 5vh;
+  padding-left: 3vh;
+  color: #ea8127;
+  font-size: 2vh;
+}
+.email_input {
+  width: 30vw;
+  height: 7vh;
+  border: 2px solid #ea8127;
+  outline: #ea8127;
+  background: none;
+  border-radius: 5vh;
+  padding-left: 3vh;
+  color: #ea8127;
+  font-size: 2vh;
+}
+.text_area {
+  width: 30vw;
+  height: 30vh;
+  border: 2px solid #ea8127;
+  outline: #ea8127;
+  background: none;
+  border-radius: 5vh;
+  padding-left: 3vh;
+  padding-top: 3vh;
+  resize: none;
+  color: #ea8127;
+  font-size: 2vh;
+}
+.submit_btn {
+  width: 13vw;
+  z-index: 2;
+  background-color: transparent;
+  color: white;
+  border: 2px solid #ea8127;
+  padding-top: 1.5vh;
+  padding-bottom: 1.5vh;
+  font-size: 3vh;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  border-radius: 20vh;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.submit_btn:hover {
+  background-color: #ea8127;
+  color: black;
+}
+.contact_img {
+  width: 40vw;
+  height: 78vh;
+  position: relative;
+  top:6.3vh;
+  z-index: 2;
+}

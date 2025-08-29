@@ -1,0 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Caveat:wght@400..700&family=Francois+One&family=Londrina+Outline&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+.marketplace_main {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #0e0e19, #06080e);
+}

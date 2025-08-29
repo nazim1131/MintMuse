@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Caveat:wght@400..700&family=Francois+One&family=Londrina+Outline&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+.featured_main_container {
+  width: 100vw;
+  height: 200vh;
+  background: linear-gradient(to bottom, #0e0e19, #06080e);
+}
+.featured {
+  color: #ea8127;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  padding-left: 5vh;
+  padding-top: 3vh;
+  font-size: 4vw;
+}
+.featured_head_tagline {
+  color: #ea8127;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  padding-left: 5vh;
+  padding-top: 3vh;
+}
+.btn_div {
+  display: flex;
+  gap: 4vh;
+  padding-left: 5vh;
+  padding-top: 10vh;
+}
+.featured_nft_grid {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10vh;
+  padding: 0 5vh 0 5vh;
+}
+.div_buttons {
+  width: 10vw;
+  height: 5vh;
+  border: none;
+  border-radius: 7vh;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  background-color: #ea8127;
+  font-size: 2.5vh;
+}
+.div_buttons:hover {
+  cursor: pointer;
+}
+.featured_nft_row{
+  display: flex;
+  justify-content: space-between;
+  padding: 10vh 5vh 0 5vh;
+}
+.row_elements {
+  width: 25vw;
+  height: 65vh;
+  background-color: #283f5dea;
+  border: none;
+  border-radius: 5vh;
+}
+.nft_name_div {
+  display: flex;
+  justify-content: space-between;
+  color: #ea8127;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  padding: 2vh 3vh 0 3vh;
+}
+.name_of_nft {
+  font-size: 2.5vh;
+}
+.like_heart {
+  font-size: 5vh;
+  position: relative;
+  top: -1.5vh;
+}
+.nft_number {
+  color: white;
+  padding-left: 1vh;
+}
+.like_heart:hover {
+  cursor: pointer;
+}
+.nft_image {
+  width: 20vw;
+  height: 40vh;
+  border-radius: 3vh;
+}
+.nft_img_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bid_btn_div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5vh;
+}
+.bid_btn {
+  width: 13vw;
+  height: 7vh;
+  border: 2px solid #ea8127;
+  border-radius: 7vh;
+  background: none;
+  color: white;
+  font-family: "Antonio", serif;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  font-size: 2.5vh;
+}
+.bid_btn:hover{
+    background-color: #ea8127;
+    color: black;
+    cursor: pointer;
+}
